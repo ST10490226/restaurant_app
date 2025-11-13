@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "restusrant_app",
+    "slug": "restusrant_app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "assets/chef_logo.jpg",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "assets/chef_logo.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "assets/chef_logo.jpg",
+        "backgroundColor": "grey"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
